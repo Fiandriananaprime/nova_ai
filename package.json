@@ -1,6 +1,6 @@
 {
   "name": "@xvortex/nova-agent",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Agent IA local de développement piloté par CLI, Edge et patchs validés",
   "type": "module",
   "author": {
